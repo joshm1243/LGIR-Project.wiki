@@ -1,6 +1,0 @@
-# WebSocket Overview
-
-## Workspace
-
-## Settings
-
