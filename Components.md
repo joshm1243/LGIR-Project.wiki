@@ -1,0 +1,1 @@
+Info on each component and its configuration. What can it be used with?
